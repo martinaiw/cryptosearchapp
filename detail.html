@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoView - Details</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor:pointer">₵ CryptoView</div>
+        <button onclick="window.history.back()" class="back-btn">← Back</button>
+    </nav>
+
+    <main class="detail-container">
+        <header class="coin-header">
+            <img id="coinImage" src="" alt="" style="width: 64px; height: 64px;">
+            <h1 id="coinName">Loading...</h1>
+        </header>
+
+        <section class="info-grid">
+            <div class="price-cards" id="prices">
+                <p>Fetching current prices...</p>
+            </div>
+
+            <div class="chart-container" style="position: relative; height:400px; width:100%; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+                <canvas id="priceChart"></canvas>
+            </div>
+        </section>
+
+        <section class="description">
+            <h3>About this coin</h3>
+            <p id="coinDescription">Description will appear here...</p>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <script src="detail.js"></script>
+</body>
+</html>
